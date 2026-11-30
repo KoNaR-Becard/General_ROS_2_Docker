@@ -16,3 +16,6 @@
 [submodule "workspace/src/Drone_Control_Node"]
 	path = workspace/src/Drone_Control_Node
 	url = https://github.com/KoNaR-Becard/Drone_Control_Node.git
+[submodule "workspace/src/Drone_Arm_Node"]
+	path = workspace/src/Drone_Arm_Node
+	url = https://github.com/KoNaR-Becard/Drone_Arm_Node.git
